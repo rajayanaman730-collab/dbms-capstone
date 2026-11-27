@@ -1,0 +1,443 @@
+
+/* CampusCycle - Sell Item Page */
+
+.sell-page {
+  min-height: 100vh;
+  background: #fbfaf6;
+  color: #253b32;
+}
+
+.sell-page .navbar {
+  position: relative;
+  height: 76px;
+  padding: 0 8%;
+  background: #fbfaf6;
+  border-bottom: 1px solid #e9e9df;
+}
+
+.sell-nav-label {
+  padding: 10px 15px;
+  border-radius: 7px;
+  background: #e9eee5;
+  color: #245c43;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.sell-container {
+  width: min(1100px, 90%);
+  margin: 0 auto;
+  padding: 35px 0 75px;
+}
+
+.back-link {
+  display: inline-block;
+  margin-bottom: 25px;
+  color: #66816d;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.back-link:hover {
+  color: #245c43;
+}
+
+.sell-heading {
+  margin-bottom: 35px;
+  text-align: center;
+}
+
+.sell-heading .eyebrow {
+  color: #63876b;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.sell-heading h1 {
+  margin: 12px 0 8px;
+  color: #253b32;
+  font-family: Manrope, sans-serif;
+  font-size: clamp(34px, 4vw, 46px);
+  font-weight: 800;
+  letter-spacing: -1.8px;
+}
+
+.sell-heading p {
+  margin: 0;
+  color: #7b857a;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.sell-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.5fr) minmax(280px, 0.85fr);
+  align-items: start;
+  gap: 26px;
+}
+
+.sell-form,
+.listing-preview {
+  overflow: hidden;
+  border: 1px solid #e8eae1;
+  border-radius: 15px;
+  background: white;
+  box-shadow: 0 6px 24px #253b3209;
+}
+
+.sell-form {
+  display: flex;
+  flex-direction: column;
+  padding: 30px;
+}
+
+.form-section-title {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 28px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid #edf0e9;
+}
+
+.form-number {
+  display: grid;
+  place-items: center;
+  width: 42px;
+  height: 42px;
+  flex-shrink: 0;
+  border-radius: 11px;
+  background: #edf3eb;
+  color: #245c43;
+  font-size: 13px;
+  font-weight: 800;
+}
+
+.form-section-title h2 {
+  margin: 0 0 5px;
+  color: #253b32;
+  font-family: Manrope, sans-serif;
+  font-size: 17px;
+}
+
+.form-section-title p {
+  margin: 0;
+  color: #899087;
+  font-size: 12px;
+}
+
+.sell-form > label {
+  margin: 17px 0 8px;
+  color: #43594b;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.sell-form > input,
+.sell-form > select,
+.sell-form > textarea {
+  width: 100%;
+  padding: 13px 14px;
+  border: 1px solid #e1e6dd;
+  border-radius: 8px;
+  outline: none;
+  background: #fff;
+  color: #253b32;
+  font: inherit;
+  font-size: 13px;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.sell-form > input,
+.sell-form > select {
+  min-height: 46px;
+}
+
+.sell-form > textarea {
+  min-height: 110px;
+  resize: vertical;
+  line-height: 1.6;
+}
+
+.sell-form > input:focus,
+.sell-form > select:focus,
+.sell-form > textarea:focus {
+  border-color: #63876b;
+  box-shadow: 0 0 0 3px #63876b18;
+}
+
+.sell-form input::placeholder,
+.sell-form textarea::placeholder {
+  color: #a0a79e;
+}
+
+/* Image upload */
+
+.image-upload-box {
+  position: relative;
+  min-height: 145px;
+  margin-top: 5px;
+  overflow: hidden;
+  border: 1px dashed #b9cbb9;
+  border-radius: 10px;
+  background: #f8faf6;
+}
+
+.image-upload-label {
+  display: flex;
+  min-height: 145px;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  color: #63876b;
+  cursor: pointer;
+}
+
+.image-upload-label strong {
+  color: #43594b;
+  font-size: 13px;
+}
+
+.image-upload-label span {
+  color: #929b90;
+  font-size: 11px;
+}
+
+.image-upload-label:hover {
+  background: #f0f5ed;
+}
+
+.image-upload-preview {
+  position: relative;
+  height: 190px;
+  padding: 10px;
+  text-align: center;
+}
+
+.image-upload-preview img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  border-radius: 7px;
+}
+
+.remove-image-button {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  display: grid;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  border: 0;
+  border-radius: 50%;
+  background: white;
+  color: #bd4141;
+  box-shadow: 0 2px 8px #00000015;
+  cursor: pointer;
+}
+
+/* Error and publish button */
+
+.form-error {
+  margin: 15px 0 0;
+  color: #c43e3e;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.publish-button {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  margin-top: 25px;
+  padding: 15px 19px;
+  border: 0;
+  border-radius: 9px;
+  background: #245c43;
+  color: white;
+  font-size: 14px;
+  font-weight: 700;
+  transition: background 0.2s, transform 0.2s;
+}
+
+.publish-button:hover {
+  background: #194530;
+  transform: translateY(-1px);
+}
+
+.publish-button:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.publish-button span {
+  font-size: 19px;
+}
+
+.form-footnote {
+  margin: 14px 0 0;
+  color: #92998f;
+  font-size: 11px;
+  line-height: 1.6;
+  text-align: center;
+}
+
+/* Listing preview */
+
+.listing-preview {
+  position: sticky;
+  top: 20px;
+}
+
+.preview-label {
+  display: block;
+  padding: 19px;
+  border-bottom: 1px solid #edf0e9;
+  color: #63816b;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+  text-align: center;
+}
+
+.preview-art {
+  position: relative;
+  display: grid;
+  place-items: center;
+  height: 210px;
+  background: #edf1e8;
+}
+
+.preview-art > span {
+  font-size: 75px;
+}
+
+.preview-art small {
+  position: absolute;
+  right: 15px;
+  bottom: 13px;
+  color: #66816d;
+  font-size: 10px;
+  font-weight: 700;
+}
+
+.preview-product-image {
+  width: 100%;
+  height: 100%;
+  padding: 12px;
+  object-fit: contain;
+}
+
+.preview-content {
+  padding: 22px;
+  text-align: center;
+}
+
+.preview-category {
+  color: #66856b;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+}
+
+.preview-content h3 {
+  margin: 12px 0 7px;
+  color: #253b32;
+  font-family: Manrope, sans-serif;
+  font-size: 18px;
+  overflow-wrap: anywhere;
+}
+
+.preview-content > p {
+  color: #899087;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.preview-content > strong {
+  display: block;
+  margin: 16px 0;
+  color: #245c43;
+  font-family: Manrope, sans-serif;
+  font-size: 25px;
+}
+
+.preview-divider {
+  height: 1px;
+  margin: 17px 0;
+  background: #edf0e9;
+}
+
+.preview-content .preview-description {
+  color: #778176;
+  font-size: 12px;
+  line-height: 1.7;
+  overflow-wrap: anywhere;
+}
+
+.preview-note {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 15px 18px;
+  background: #f0f4eb;
+}
+
+.preview-note > span {
+  font-size: 21px;
+}
+
+.preview-note p {
+  margin: 0;
+  color: #66816d;
+  font-size: 10px;
+  line-height: 1.6;
+}
+
+/* Responsive design */
+
+@media (max-width: 800px) {
+  .sell-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .listing-preview {
+    position: static;
+  }
+}
+
+@media (max-width: 550px) {
+  .sell-page .navbar {
+    height: auto;
+    min-height: 70px;
+    padding: 15px 5%;
+    flex-wrap: wrap;
+  }
+
+  .sell-container {
+    width: 92%;
+    padding-top: 25px;
+  }
+
+  .sell-form {
+    padding: 20px 16px;
+  }
+
+  .sell-heading {
+    margin-bottom: 25px;
+  }
+
+  .sell-heading h1 {
+    font-size: 34px;
+  }
+
+  .preview-art {
+    height: 180px;
+  }
+}
